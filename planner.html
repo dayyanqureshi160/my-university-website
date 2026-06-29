@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner - StudyPlanner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span>StudyPlanner</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" title="Toggle dark mode">🌙</button>
+                <button class="mobile-menu-btn">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text fade-in">
+                        <h1>Your Study Planner</h1>
+                        <p>Add, organize, and track your study tasks all in one beautiful place.</p>
+                    </div>
+                    <div class="hero-image fade-in">
+                        <div class="hero-placeholder">📝</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="planner-section">
+            <div class="container">
+                <div class="planner-container">
+                    <div class="task-form fade-in">
+                        <h3 style="margin-bottom: 24px; font-size: 1.5rem;">Add New Task</h3>
+                        <form id="taskForm">
+                            <div class="form-grid">
+                                <div class="form-group full">
+                                    <label for="taskTitle">Task Title *</label>
+                                    <input type="text" id="taskTitle" placeholder="e.g., Complete Math Assignment" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="taskSubject">Subject</label>
+                                    <select id="taskSubject">
+                                        <option value="">Select subject</option>
+                                        <option value="Mathematics">Mathematics</option>
+                                        <option value="Physics">Physics</option>
+                                        <option value="Chemistry">Chemistry</option>
+                                        <option value="Biology">Biology</option>
+                                        <option value="Computer Science">Computer Science</option>
+                                        <option value="English">English</option>
+                                        <option value="History">History</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="taskPriority">Priority *</label>
+                                    <select id="taskPriority" required>
+                                        <option value="low">Low</option>
+                                        <option value="medium" selected>Medium</option>
+                                        <option value="high">High</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="taskDeadline">Deadline *</label>
+                                    <input type="date" id="taskDeadline" required>
+                                </div>
+                                <div class="form-group full">
+                                    <label for="taskDesc">Description</label>
+                                    <textarea id="taskDesc" rows="3" placeholder="Add any additional details..."></textarea>
+                                </div>
+                                <div class="form-group full">
+                                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                        <span>Add Task</span>
+                                        <span>+</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="planner-header fade-in">
+                        <h3 style="font-size: 1.5rem;">Your Tasks</h3>
+                        <div class="planner-filters">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="active">Active</button>
+                            <button class="filter-btn" data-filter="completed">Completed</button>
+                            <button class="filter-btn" data-filter="high">High Priority</button>
+                            <button class="filter-btn" data-filter="medium">Medium</button>
+                            <button class="filter-btn" data-filter="low">Low</button>
+                        </div>
+                    </div>
+
+                    <div id="taskList" class="task-list"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">📚</span>
+                        <span>StudyPlanner</span>
+                    </a>
+                    <p style="margin-top: 16px; color: var(--text-secondary);">Your ultimate companion for academic success. Study smarter, not harder.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="planner.html">Planner</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Features</h3>
+                    <ul>
+                        <li><a href="#">Task Management</a></li>
+                        <li><a href="#">Dark Mode</a></li>
+                        <li><a href="#">Local Storage</a></li>
+                        <li><a href="#">Filters</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 StudyPlanner. All rights reserved. Built with ❤️ for students.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top">↑</button>
+
+    <script src="js/script.js"></script>
+    <script src="js/planner.js"></script>
+</body>
+</html>
